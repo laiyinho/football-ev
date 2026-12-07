@@ -1,0 +1,9 @@
+date,home,away,home_goals,away_goals
+2026-01-01,Team A,Team B,2,1
+2026-01-02,Team C,Team D,0,0
+2026-01-08,Team B,Team C,1,1
+2026-01-09,Team D,Team A,0,2
+2026-01-15,Team A,Team C,1,0
+2026-01-16,Team B,Team D,2,2
+2026-01-22,Team C,Team A,2,1
+2026-01-23,Team D,Team B,1,0
